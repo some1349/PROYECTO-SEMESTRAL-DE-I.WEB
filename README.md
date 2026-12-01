@@ -109,6 +109,13 @@ Para usarla, abre `SPORTRES FRONTEND/FASE3-FRONTEND/index.html` en cualquier nav
   - Contraste de colores de 4.5:1 como mínimo en textos (WCAG 2.1 AA), verificado en `docs/contraste.txt`.
 - **Correspondencia con el diseño:** mantiene las pantallas, los roles, los menús y el flujo de 3 pasos del prototipo, el sitemap y la navegación de la Fase 2.
 
+## Fase 4 – Sistema en PHP y MySQL
+- Sitio en vivo: https://sportres-g2.infinityfreeapp.com
+- Código: carpeta SPORTRES-FASE4-PHP
+- Cuentas de demo: cliente@sportres.com / Cliente123,
+  operativo@sportres.com / Operativo123,
+  admin@sportres.com / Admin123
+  
 El anexo de **Autoría e IA** (tabla de aportes individuales, uso de la IA y prompts más relevantes) está en la carpeta `Autoría`.
 
 ## Uso de la inteligencia artificial
